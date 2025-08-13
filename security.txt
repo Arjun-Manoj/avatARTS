@@ -1,0 +1,3 @@
+Contact: security@avatarts.example
+Encryption: https://example.com/pgp-key.txt
+Acknowledgements: security@avatarts.example

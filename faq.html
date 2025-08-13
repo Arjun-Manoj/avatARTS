@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FAQs — avatARTS</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">avatARTS</a>
+    <nav class="main-nav" role="navigation" aria-label="Main navigation">
+      <a href="gallery.html">Gallery</a>
+      <a href="customize.html">Customize</a>
+      <a href="avatar.html">Dressing Room</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQs</a>
+    </nav>
+    <a id="cta" class="button" href="customize.html">Start Designing</a>
+    <button id="menu-toggle" class="hamburger" aria-label="menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><h1>FAQs & Contact</h1><p>Questions about usage, licensing, or collaboration — check the FAQs or message us below.</p></div>
+      <div class="faq-grid">
+        <div class="faq-list">
+          <details open><summary>Can I use artworks commercially?</summary><p>Licensing depends on the artwork. We provide details per artwork. For commercial use or production, check licensing terms or contact partnerships.</p></details>
+          <details><summary>How do I save or share my design?</summary><p>Use the Download buttons on the customizer and avatar sections to export PNGs. Share them on social platforms or save locally.</p></details>
+          <details><summary>What file formats are supported for uploads?</summary><p>We currently support JPEG and PNG uploads for artwork. Vector support may be added later.</p></details>
+        </div>
+
+        <form id="contact-form" class="contact-card" onsubmit="event.preventDefault(); alert('Form submitted — this is a demo.');">
+          <h3>Contact us</h3>
+          <label>Name <input required placeholder="Your name" /></label>
+          <label>Email <input required type="email" placeholder="you@example.com" /></label>
+          <label>Message <textarea required rows="5" placeholder="Tell us about your project..."></textarea></label>
+          <div class="form-actions"><button type="submit" class="button">Send</button><a class="muted-link" href="mailto:support@avatarts.example">support@avatarts.example</a></div>
+          <div class="socials"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Twitter">X</a><a href="#" aria-label="LinkedIn">in</a></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer"><div class="container">© <span id="year"></span> avatARTS</div></footer>
+<script src="app.js" defer></script>
+</body></html>

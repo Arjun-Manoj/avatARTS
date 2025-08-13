@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>avatARTS — Where art meets fashion</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">avatARTS</a>
+    <nav class="main-nav" role="navigation" aria-label="Main navigation">
+      <a href="gallery.html">Gallery</a>
+      <a href="customize.html">Customize</a>
+      <a href="avatar.html">Dressing Room</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQs</a>
+    </nav>
+    <a id="cta" class="button" href="customize.html">Start Designing</a>
+    <button id="menu-toggle" class="hamburger" aria-label="menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1>Where art meets fashion.</h1>
+        <p>Create wearable art — apply iconic artworks to clothes, preview on diverse avatars, and share your look.</p>
+        <div class="hero-actions">
+          <a class="button" href="gallery.html">Explore Art</a>
+          <a class="button outline" href="customize.html">Customize Now</a>
+        </div>
+        <ul class="feature-list">
+          <li>Real-time customization</li>
+          <li>Avatar previews with adjustable skin tones</li>
+          <li>Shareable design exports</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container section-head">
+      <h2>Art Gallery Preview</h2>
+      <p>Curated artworks ready for customization.</p>
+      <div id="gallery-preview-grid" class="gallery-grid" style="margin-top:18px;"></div>
+      <a href="gallery.html" class="button" style="margin-top:12px;display:inline-block">View Full Gallery</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container section-head">
+      <h2>Clothing Customizer (Preview)</h2>
+      <p>Place art onto clothing and experiment with scale and placement.</p>
+      <img src="assets/customizer-preview.png" alt="Customizer preview" style="max-width:420px;border-radius:12px;margin-top:12px">
+      <div style="margin-top:12px"><a href="customize.html" class="button">Open Full Customizer</a></div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container section-head">
+      <h2>Dressing Room Preview</h2>
+      <p>Try designs on inclusive avatars.</p>
+      <div style="display:flex;gap:12px;margin-top:12px;align-items:center">
+        <img src="assets/team1.jpg" alt="avatar preview" style="width:160px;border-radius:12px">
+        <div>
+          <p style="color:var(--muted);margin-bottom:1rem">Preview your look on diverse avatars and change skin tones.</p>
+          <a href="avatar.html" class="button">Open Dressing Room</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container section-head">
+      <h2>About avatARTS</h2>
+      <p style="margin-bottom:1rem">We combine curated artworks with modern customization tools and inclusive avatar previews so everyone can see their style represented.</p>
+      <a href="about.html" class="button" style="margin-top:12px">Read More</a>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container section-head">
+      <h2>FAQs & Contact</h2>
+      <p style="margin-bottom:1rem">Questions about usage, licensing, or collaboration — check the FAQs or message us.</p>
+      <a href="faq.html" class="button" style="margin-top:12px">View FAQs</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>© <span id="year"></span> avatARTS</div>
+    <div class="foot-links"><a href="about.html">About</a> <a href="faq.html" style="margin-left:10px">Support</a></div>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

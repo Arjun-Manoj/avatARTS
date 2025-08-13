@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gallery — avatARTS</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">avatARTS</a>
+    <nav class="main-nav" role="navigation" aria-label="Main navigation">
+      <a href="gallery.html">Gallery</a>
+      <a href="customize.html">Customize</a>
+      <a href="avatar.html">Dressing Room</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQs</a>
+    </nav>
+    <a id="cta" class="button" href="customize.html">Start Designing</a>
+    <button id="menu-toggle" class="hamburger" aria-label="menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h1>Gallery</h1>
+        <p>Browse all available artworks with search & filters.</p>
+      </div>
+      <div class="gallery-controls">
+        <input id="gallery-search" placeholder="Search artist, style, or period..." aria-label="Search artworks" />
+        <select id="gallery-filter" aria-label="Filter artworks">
+          <option value="all">All styles</option>
+          <option value="classical">Classical</option>
+          <option value="impressionism">Impressionism</option>
+          <option value="modern">Modern</option>
+          <option value="contemporary">Contemporary</option>
+        </select>
+      </div>
+
+      <div id="art-grid" class="gallery-grid"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer"><div class="container">© <span id="year"></span> avatARTS</div></footer>
+<script src="app.js" defer></script>
+</body></html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Customize — avatARTS</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">avatARTS</a>
+    <nav class="main-nav" role="navigation" aria-label="Main navigation">
+      <a href="gallery.html">Gallery</a>
+      <a href="customize.html">Customize</a>
+      <a href="avatar.html">Dressing Room</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQs</a>
+    </nav>
+    <a id="cta" class="button" href="customize.html">Start Designing</a>
+    <button id="menu-toggle" class="hamburger" aria-label="menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="section alt">
+    <div class="container customize-grid">
+      <div class="panel">
+        <h3>Clothing Customizer</h3>
+        <p>Choose an item, then drag, rotate, and scale the artwork on the clothing canvas.</p>
+
+        <div class="clothing-select">
+          <label>Clothing item</label>
+          <div class="items" role="tablist" aria-label="Clothing items">
+            <button class="item-btn active" data-item="tshirt">T-Shirt</button>
+            <button class="item-btn" data-item="shirt">Shirt</button>
+            <button class="item-btn" data-item="skirt">Skirt</button>
+            <button class="item-btn" data-item="pants">Pants</button>
+          </div>
+        </div>
+
+        <div class="toolbelt">
+          <button id="place-art" class="button outline">Place Selected Art</button>
+          <button id="reset-canvas" class="button muted">Reset</button>
+          <label class="small" style="color:var(--muted)">Opacity <input id="art-opacity" type="range" min="10" max="100" value="100"></label>
+        </div>
+
+        <div class="thumbs-row" id="selected-art-preview"></div>
+      </div>
+
+      <div class="panel canvas-panel">
+        <div class="canvas-toolbar">
+          <div><strong>Preview</strong></div>
+          <div><button id="download-design" class="button">Download</button></div>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="fashion-canvas" width="600" height="700" aria-label="Customization canvas"></canvas>
+        </div>
+        <p class="hint">Tip: click artwork to select, then use mouse/touch to drag. Use mouse wheel or pinch to scale, and shift+drag to rotate.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer"><div class="container">© <span id="year"></span> avatARTS</div></footer>
+<script src="app.js" defer></script>
+</body></html>

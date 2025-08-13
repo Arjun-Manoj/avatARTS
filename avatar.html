@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dressing Room — avatARTS</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">avatARTS</a>
+    <nav class="main-nav" role="navigation" aria-label="Main navigation">
+      <a href="gallery.html">Gallery</a>
+      <a href="customize.html">Customize</a>
+      <a href="avatar.html">Dressing Room</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQs</a>
+    </nav>
+    <a id="cta" class="button" href="customize.html">Start Designing</a>
+    <button id="menu-toggle" class="hamburger" aria-label="menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><h2>Avatar Dressing Room</h2><p>Drag your customized clothing or artworks onto an avatar. Change skin tone and download a shareable preview.</p></div>
+      <div class="avatar-grid">
+        <div class="avatar-panel">
+          <div class="avatar-controls" style="display:flex;gap:8px;align-items:center;margin-bottom:12px">
+            <label>Skin tone
+              <select id="skin-tone">
+                <option value="#f6e3d3">Light</option>
+                <option value="#e0b98f">Warm</option>
+                <option value="#b57a57">Tan</option>
+                <option value="#7b4a32">Brown</option>
+                <option value="#3a2a22">Deep</option>
+              </select>
+            </label>
+            <button id="clear-wardrobe" class="button muted">Clear</button>
+            <button id="download-avatar" class="button">Download Avatar</button>
+          </div>
+          <div class="avatar-stage" id="avatar-stage">
+            <svg id="avatar-svg" viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Avatar">
+              <defs><clipPath id="clothClip"><rect x="90" y="160" width="220" height="260" rx="20" /></clipPath></defs>
+              <rect width="100%" height="100%" fill="transparent"/>
+              <g id="avatar-body">
+                <circle cx="200" cy="110" r="60" id="avatar-head" fill="#f6e3d3"></circle>
+                <rect x="90" y="160" width="220" height="260" rx="20" fill="#fff" stroke="#eee"></rect>
+                <g id="clothes-layer" clip-path="url(#clothClip)"></g>
+              </g>
+            </svg>
+          </div>
+          <p class="hint">Drag artworks from the gallery into the avatar area. Once placed, click to remove or download the final avatar image.</p>
+        </div>
+
+        <div class="wardrobe-panel">
+          <h4>Wardrobe — Gallery</h4>
+          <div id="wardrobe" class="grid small-grid"></div>
+          <h4 class="mt">Your Saved Designs</h4>
+          <div id="saved-designs" class="grid small-grid"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer"><div class="container">© <span id="year"></span> avatARTS</div></footer>
+<script src="app.js" defer></script>
+</body></html>
